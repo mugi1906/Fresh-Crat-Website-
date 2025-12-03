@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Fresh Cart</title>
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="icon"  href="./fresh Cart-imgs/icon-shop.png">
+</head>
+<body>
+	<div style="background: #F0F3F2;">
+		<div class="d-flex align-items-center pt-3 justify-content-between container" style="height: 25px; font-size: 15px;">
+			<p class="">Super Value Deals - Save more with coupons</p>
+			<p class="para1-4">english</p>
+		</div>
+	</div>
+	<nav class="navbar navbar-expand-lg border" id="top" style="background-color: white;">
+		<header class="container d-flex flex-column">
+			<div class="Nav-1 d-flex align-items-center justify-content-between w-100" style="padding: 12px 0px">
+				<div class="nav-list-1 d-flex">
+					<div class="log-img mt-1 d-flex gap-5 pe-5">
+						<img src="./fresh Cart-imgs/log-img.png">
+					</div>
+					<div class="inp-but d-flex gap-4" style="padding-left: 20px;" id="navbarlink">
+						<form class="forms d-flex">
+							<input type="search" name="search" placeholder="Search for Product" class="form-control collapse navbar-collapse "id="navbarlink">
+							<button class="search-but collapse navbar-collapse"id="navbarlink"><i class="fa-solid fa-magnifying-glass"></i></button>
+						</form>
+						<div class="loc-but">
+							<button class="btn border collapse navbar-collapse"id="navbarlink">
+								<ion-icon name="location-outline"></ion-icon>
+								Location
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="icons d-flex justify-content-end align-items-center">
+					<div class="iocn d-flex align-items-center">
+						<div class="icon-1 position-relative ms-4 " id="navbarlink">
+					        <ion-icon name="heart-outline" class="fs-4"></ion-icon>
+					        <span class="position-absolute top-0 start-100 translate-middle badge bg-success rounded-pill">
+					            5
+					        </span>
+					    </div>
+						<div class="icon-1 ms-4 fs-4 " >
+							<ion-icon name="person-outline"></ion-icon>
+						</div>
+						<div class="icon-1 position-relative ms-4 " >
+							<ion-icon name="bag-outline" class="fs-4"></ion-icon>
+					        <span class="position-absolute top-0 start-100 translate-middle badge bg-success rounded-pill">
+					            0
+					        </span>
+						</div>
+					</div>
+					<div class="ps-md-3 mb-2">
+						<button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarlink" ><span class="navbar-toggler-icon"></span></button>
+					</div>
+				</div>
+			</div>
+			<div class="list-log-sing d-flex align-items-center  w-100">
+				<div class="Nav-2 collapse navbar-collapse" id="navbarlink">
+				<ul class="nav-list d-flex align-items-center justify-content-start mt-2 gap-4 fs-6" type="none">
+					<li>
+						<div class=" all-dept dropdown">
+						  <button class="btn dropdown-toggle text-light d-flex align-items-center gap-2" type="button" data-bs-toggle="dropdown" aria-expanded="false" style="background-color: #0AAD0A;">
+						  	<ion-icon name="grid-outline"></ion-icon>
+						    All Department
+						  </button>
+						  <ul class="dropdown-menu">
+						    <li><button class="dropdown-item" type="button">Action</button></li>
+						    <li><button class="dropdown-item" type="button">Another action</button></li>
+						    <li><button class="dropdown-item" type="button">Something else here</button></li>
+						  </ul>
+						</div>
+					</li>
+					<li>Home</li>
+					<li>
+						<div class=" all-dept dropdown">
+						  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+						    Dropdown Menu
+						  </button>
+						  <ul class="dropdown-menu">
+						    <li><button class="dropdown-item" type="button">Action</button></li>
+						    <li><button class="dropdown-item" type="button">Another action</button></li>
+						    <li><button class="dropdown-item" type="button">Something else here</button></li>
+						  </ul>
+						</div>
+					</li>
+					<li>Mega Menu</li>
+					<li>Dashborad</li>
+				</ul>
+			</div>
+			<div class="d-flex align-items-center gap-2">
+			        <div>
+				        <div class="Modal-but">
+				        	<button class="btn " type="button" data-bs-toggle="modal" data-bs-target="#modelTask">Sing In</button>
+	      			        </div>
+				        	<div class="modal fade" id="modelTask">
+					          <div class="modal-dialog">
+					            <div class="modal-content">
+					              <div class="modal-header">
+					                <h3 class="modal-title">Sing in</h3>
+					                <button type="button" data-bs-dismiss="modal" class="btn-close"></button>
+					              </div>
+					              <div class="modal-body">
+					                <form>
+					                  <div>
+					                    <label class="form-lable" from="textname">Email ID :</label>
+					                    <input class="form-control" id="textname" type="email" name="email" placeholder="Enter Your Email">
+					                  </div>
+					                  <div>
+					                    <label class="form-lable" from="textname">Password</label>
+					                    <input class="form-control" id="textname" type="Password" name="Password" placeholder="Enter Your Password"></input>
+					                  </div>
+					                  <div>
+					                    <label from="form-lable">Number</label>
+					                    <input class="form-control" id="textname" type="Number" name="Number" placeholder="Enter Your Number"></input>
+					                  </div>
+					                </form>
+					              </div>
+					              <div class="modal-footer">
+					                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+					                <button type="button" class="btn btn-success">Sumbit</button>
+					              </div>
+					            </div>
+					          </div>
+					        </div>
+				        </div>
+				        <div>
+				        	<div class="Modal-but">
+				        		<button class="btn" type="button" data-bs-toggle="modal" data-bs-target="#modelTask-1">Log In</button>
+	      			        </div>
+				        	<div class="modal fade" id="modelTask-1">
+					          <div class="modal-dialog">
+					            <div class="modal-content">
+					              <div class="modal-header">
+					                <h3 class="modal-title">Log In</h3>
+					                <button type="button" data-bs-dismiss="modal" class="btn-close"></button>
+					              </div>
+					              <div class="modal-body">
+					                <form>
+					                  <div>
+					                    <label class="form-lable" from="textname">Email ID :</label>
+					                    <input class="form-control" id="textname" type="email" name="email" placeholder="Enter Your Email">
+					                  </div>
+					                  <div>
+					                    <label class="form-lable" from="textname">Password</label>
+					                    <input class="form-control" id="textname" type="Password" name="Password" placeholder="Enter Your Password"></input>
+					                  </div>
+					                  <div>
+					                    <label from="form-lable">Number</label>
+					                    <input class="form-control" id="textname" type="Number" name="Number" placeholder="Enter Your Number"></input>
+					                  </div>
+					                </form>
+					              </div>
+					              <div class="modal-footer">
+					                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+					                <button type="button" class="btn btn-success">Sumbit</button>
+					              </div>
+					            </div>
+					       	</div>
+					    </div>
+				    </div>
+			</div>
+			</div>
+		</header>
+	</nav>
+	<main class="container">
+		<div>
+			<div id="carouselCaptions" class="Slide carousel carousel-fade slide mt-4">
+			  <div class="carousel-indicators custom-indicators">
+			    <button type="button" data-bs-target="#carouselCaptions" data-bs-slide-to="0" class="active carousel-control-prev position-relative" aria-current="true" aria-label="Slide 1" data-bs-slide="prev" ></button>
+
+			    <button type="button" class="carousel-control-next  position-relative" data-bs-slide="next" data-bs-target="#carouselCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+			  </div>
+			  <div class="Carousels-Inner carousel-inner ">
+			    <div class="Carousel-Item carousel-item active" >
+			      <img src="./fresh Cart-imgs/slide-1.jpeg" class="d-block w-100 rounded" alt="..." >
+			      <div class="car-body Carousel-Body position-absolute top-0 " style="padding: 130px 50px;">
+			        <p class="para-1 border bg-warning rounded p-1 mt-2 mb-4 " style="width: 45%; font-size: 12px; font-weight: 700;">Opaning Sale Discount 50%</p>
+			        <h1 class="heading">SuperMarket For <br> Fresh Grocery</h1>
+			        <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit, <br> sed do eiusmod sunt in culpa qui officia .</p>
+			      </div>
+			    </div>
+			    <div class="Carousel-Item carousel-item" >
+			      <img src="./fresh Cart-imgs/slider-2.jpg" class="d-block w-100 rounded" alt="..." >
+			      <div class="car-body Carousel-Body position-absolute top-0 " style="padding: 130px 50px;">
+			        <p class="para-1 border bg-warning rounded p-1" style="width: 50%; font-size: 12px; font-weight: 700;">Free Shopping-order over $100</p>
+			        <h1 class="heading" >Free Shipping <br> orders over <span class="car-body-1" style="color: green;">$100</span> </h1>
+			        <p class="mb-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit, <br> sed do eiusmod sunt in culpa qui officia .</p>
+
+			      </div>
+			    </div>
+			  </div>
+			</div>
+		</div>
+		<div class="show-Card" style="padding: 100px 0px 0px 0px;">
+			<div class=" d-flex align-items-center justify-content-between">
+				<div>
+					<h4>Featured Categories</h4>
+				</div>
+				<div class="bunt-arow">
+					<button class="btn rounded-pill" type="button" style="background-color: #ccc;"><</button>
+					<button class="btn rounded-pill" type="button" style="background-color: #ccc;">></button>
+				</div>
+			</div>
+			<div class="CardPages  my-3">
+				<div class="group-CardPages d-flex align-items-center gap-4">
+					<div class="CardPage card my-3">
+						<img src="./fresh Cart-imgs/prd-1.jpg" class="container mb-1">
+						<div class="card-body">
+							<h6 class="card-title ">Diary,Bread & Eggs</h6>
+						</div>
+					</div>
+					<div class="CardPage card my-3">
+						<img src="./fresh Cart-imgs/prd-2.jpg" class="container mb-1">
+						<div class="card-body">
+							<h6 class="card-title">Diary,Bread & Eggs</h6>
+						</div>
+					</div>
+					<div class="CardPage card my-3">
+						<img src="./fresh Cart-imgs/prd-3.jpg" class="container mb-1">
+						<div class="card-body">
+							<h6 class="card-title ">Diary,Bread & Eggs</h6>
+						</div>
+					</div>
+					<div class="CardPage card my-3">
+						<img src="./fresh Cart-imgs/prd-4.jpg" class="container mb-1">
+						<div class="card-body">
+							<h6 class="card-title ">Snack & Munchies</h6>
+						</div>
+					</div>
+					<div class="CardPage card my-3">
+						<img src="./fresh Cart-imgs/prd-5.jpg" class="container mb-1">
+						<div class="card-body">
+							<h6 class="card-title">Bakery & Biscuits</h6>
+						</div>
+					</div>
+					<div class="CardPage card my-3">
+						<img src="./fresh Cart-imgs/prd-6.jpg" class="container mb-1">
+						<div class="card-body">
+							<h6 class="card-title ">Instant Food</h6>
+						</div>
+					</div>
+					<div class="CardPage card my-3">
+						<img src="./fresh Cart-imgs/prd-7.jpg" class="container mb-1">
+						<div class="card-body">
+							<h6 class="card-title">Tea,Cooffee & Drinks</h6>
+						</div>
+					</div>
+					<div class="CardPage card my-3">
+						<img src="./fresh Cart-imgs/prd-8.jpg" class="container mb-1">
+						<div class="card-body">
+							<h6 class="card-title ">Atta,Rice & Dal</h6>
+						</div>
+					</div>
+					<div class="CardPage card my-3">
+						<img src="./fresh Cart-imgs/prd-9.jpg" class="container mb-1">
+						<div class="card-body">
+							<h6 class="card-title">Baby Care</h6>
+						</div>
+					</div>
+					<div class="CardPage card my-3">
+						<img src="./fresh Cart-imgs/prd-10.jpg" class="container mb-1">
+						<div class="card-body">
+							<h6 class="card-title">Cleaning Essentials</h6>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="">
+			<div class="shop-Prod img-shop d-flex gap-4 my-5">
+				<div class="img-prd-1 w-100 rounded">
+					<h1 class="fs-2" style="font-weight: 600;">Fruits & Vegetables</h1>
+					<p>Get Upto <span style="font-weight: 700;">30%</span> Off</p>
+					<button class="shop-but btn text-light" type="button">Shop Now</button>
+				</div>
+				<div class="shop-Prod-1 img-prd-2 w-100 rounded" >
+					<h1 class="fs-2" style="font-weight: 600;">Freshly Baked Buns</h1>
+					<p>Get Upto <span style="font-weight: 700;">25%</span> Off</p>
+					<button class="shop-but btn text-light" type="button">Shop Now</button>
+				</div>
+			</div>
+		</div>
+		<div class="">
+			<div>
+				<div class="d-flex align-items-center justify-content-between">
+					<div>
+						<h4>Popular Products</h4>
+					</div>
+					<div class="bunt-arow">
+						<button class="btn rounded-pill" type="button" style="background-color: #ccc;"><</button>
+						<button class="btn rounded-pill" type="button" style="background-color: #ccc;">></button>
+					</div>
+				</div>
+			</div>
+			<div>
+				<div class="row gap-3 justify-content-center align-items-center">
+					<div class="Shop-card card my-3 col-12 col-md-4 col-lg-2">
+						<span class="badge bg-danger m-2" style="width: 40px;">Sale</span>
+						<div class="Card-imgIcon mb-4">
+							<img src="./fresh Cart-imgs/food-imgs-1.jpg" class="container">
+							<div class="Shop-card-icon">
+								<button class="btn  border">
+									<ion-icon name="eye-outline"></ion-icon>
+								</button>
+								<button class="btn border">
+									<ion-icon name="heart-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<i class="fa-solid fa-arrow-right-arrow-left"></i>
+								</button>
+							</div>
+						</div>
+						<div class="Card-Body1 card-body px-2 ">
+							<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+							<h4 class="fs-6 pb-0">Haldiram's Sev Bhujia</h4>
+							<div class=" parsentage d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5(149)</p>
+							</div>
+							<div class="but-ret d-flex align-items-center justify-content-between">
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+								<button class="btn text-light py-1 px-3">+Add</button>
+							</div>
+						</div>
+					</div>
+					<div class="Shop-card card my-3 col-12 col-md-4 col-lg-2">
+						<span class="badge m-2" style="width: 40px;background-color: #0AAD0A;">14%</span>
+						<div class="Card-imgIcon">
+							<img src="./fresh Cart-imgs/food-imgs-2.jpg" class="container">
+							<div class="Shop-card-icon">
+								<button class="btn border">
+									<ion-icon name="eye-outline"></ion-icon>
+								</button>
+								<button class="btn border">
+									<ion-icon name="heart-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<i class="fa-solid fa-arrow-right-arrow-left"></i>
+								</button>
+							</div>
+						</div>
+						<div class="Card-Body1 card-body px-2">
+							<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+							<h4 class="fs-6 pb-0"> NutriChoice Digestive</h4>
+							<div class=" parsentage d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5(149)</p>
+							</div>
+							<div class="but-ret d-flex align-items-center justify-content-between">
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+								<button class="btn text-light py-1 px-3">+Add</button>
+							</div>
+						</div>
+					</div>
+					<div class="Shop-card card my-3 col-12 col-md-4 col-lg-2">
+						<span class="badge m-2" style="width: 40px;background-color: #0AAD0A;">50%</span>
+						<div class="Card-imgIcon">
+							<img src="./fresh Cart-imgs/food-imgs-3.jpg" class="container">
+							<div class="Shop-card-icon">
+								<button class="btn border">
+									<ion-icon name="eye-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<ion-icon name="heart-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<i class="fa-solid fa-arrow-right-arrow-left"></i>
+								</button>
+							</div>
+						</div>
+						<div class="Card-Body1 card-body px-2">
+							<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+							<h4 class="fs-6 pb-0"> Cadbury 5 Star Chocolate</h4>
+							<div class=" parsentage d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5(149)</p>
+							</div>
+							<div class="but-ret d-flex align-items-center justify-content-between">
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+								<button class="btn text-light py-1 px-3">+Add</button>
+							</div>
+						</div>
+					</div>
+					<div class="Shop-card card my-3 col-12 col-md-4 col-lg-2">
+						<span class="badge bg-danger m-2" style="width: 40px;">Hot</span>
+						<div class="Card-imgIcon">
+							<img src="./fresh Cart-imgs/food-imgs-4.jpg" class="container">
+							<div class="Shop-card-icon">
+								<button class="btn  border">
+									<ion-icon name="eye-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<ion-icon name="heart-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<i class="fa-solid fa-arrow-right-arrow-left"></i>
+								</button>
+							</div>
+						</div>
+						<div class="Card-Body1 card-body px-2">
+							<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+							<h4 class="fs-6 pb-0"> Onion Flavour Potato</h4>
+							<div class=" parsentage d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5(149)</p>
+							</div>
+							<div class="but-ret d-flex align-items-center justify-content-between">
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+								<button class="btn text-light py-1 px-3">+Add</button>
+							</div>
+						</div>
+					</div>
+					<div class="Shop-card card my-3 col-12 col-md-4 col-lg-2">
+						<span class="badge bg-info m-2" style="width: 65px;">Buy Now</span>
+						<div class="Card-imgIcon">
+							<img src="./fresh Cart-imgs/food-imgs-5.jpg" class="container">
+							<div class="Shop-card-icon">
+								<button class="btn  border">
+									<ion-icon name="eye-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<ion-icon name="heart-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<i class="fa-solid fa-arrow-right-arrow-left"></i>
+								</button>
+							</div>
+						</div>
+						<div class="Card-Body1 card-body px-2 ">
+							<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+							<h4 class="fs-6 pb-0"> Salted Instant Popcorn</h4>
+							<div class=" parsentage d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5(149)</p>
+							</div>
+							<div class="but-ret d-flex align-items-center justify-content-between">
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+								<button class="btn text-light py-1 px-3">+Add</button>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="row gap-3 justify-content-center align-items-center">
+					<div class="Shop-card card my-3 col-12 col-md-4 col-lg-2">
+						<span class="badge bg-danger m-2" style="width: 40px;">Sale</span>
+						<div class="Card-imgIcon">
+							<img src="./fresh Cart-imgs/food-imgs-6.jpg" class="container">
+							<div class="Shop-card-icon">
+								<button class="btn  border">
+									<ion-icon name="eye-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<ion-icon name="heart-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<i class="fa-solid fa-arrow-right-arrow-left"></i>
+								</button>
+							</div>
+						</div>
+						<div class="Card-Body1 card-body px-2 ">
+							<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+							<h4 class="fs-6 pb-0"> Blueberry Greek Yogurt</h4>
+							<div class=" parsentage d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5(149)</p>
+							</div>
+							<div class="but-ret d-flex align-items-center justify-content-between">
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+								<button class="btn text-light py-1 px-3">+Add</button>
+							</div>
+						</div>
+					</div>
+					<div class="Shop-card card my-3 col-12 col-md-4 col-lg-2">
+						<span class="badge m-2" style="width: 40px;background-color: #0AAD0A;">12%</span>
+						<div class="Card-imgIcon">
+							<img src="./fresh Cart-imgs/food-imgs-7.jpg" class="container">
+							<div class="Shop-card-icon">
+								<button class="btn  border">
+									<ion-icon name="eye-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<ion-icon name="heart-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<i class="fa-solid fa-arrow-right-arrow-left"></i>
+								</button>
+							</div>
+						</div>
+						<div class="Card-Body1 card-body px-2 ">
+							<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+							<h4 class="fs-6 pb-0"> Britannia Cheese Slices</h4>
+							<div class=" parsentage d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5(149)</p>
+							</div>
+							<div class="but-ret d-flex align-items-center justify-content-between">
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+								<button class="btn text-light py-1 px-3">+Add</button>
+							</div>
+						</div>
+					</div>
+					<div class="Shop-card card my-3 col-12 col-md-4 col-lg-2">
+						<span class="badge bg-secondary m-2" style="width: 85px;">Otu Of Stack</span>
+						<div class="Card-imgIcon">
+							<img src="./fresh Cart-imgs/food-imgs-8.jpg" class="container">
+							<div class="Shop-card-icon">
+								<button class="btn  border">
+									<ion-icon name="eye-outline"></ion-icon>
+								</button>
+								<button class="btn border">
+									<ion-icon name="heart-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<i class="fa-solid fa-arrow-right-arrow-left"></i>
+								</button>
+							</div>
+						</div>
+						<div class="Card-Body1 card-body px-2 ">
+							<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+							<h4 class="fs-6 pb-0"> Kellogg's Original Cereals</h4>
+							<div class=" parsentage d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5(149)</p>
+							</div>
+							<div class="but-ret d-flex align-items-center justify-content-between">
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+								<button class="btn text-light py-1 px-3">+Add</button>
+							</div>
+						</div>
+					</div>
+					<div class="Shop-card card my-3 col-12 col-md-4 col-lg-2">
+						<span class="badge bg-danger m-2" style="width: 40px;">Hot</span>
+						<div class="Card-imgIcon">
+							<img src="./fresh Cart-imgs/food-imgs-9.jpg" class="container">
+							<div class="Shop-card-icon">
+								<button class="btn  border">
+									<ion-icon name="eye-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<ion-icon name="heart-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<i class="fa-solid fa-arrow-right-arrow-left"></i>
+								</button>
+							</div>
+						</div>
+						<div class=" Card-Body1 card-body px-2 ">
+							<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+							<h4 class="fs-6 pb-0"> Slurrp Millet Chocolate</h4>
+							<div class=" parsentage d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5(149)</p>
+							</div>
+							<div class="but-ret d-flex align-items-center justify-content-between">
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+								<button class="btn text-light py-1 px-3">+Add</button>
+							</div>
+						</div>
+					</div>
+					<div class="Shop-card card my-3 col-12 col-md-4 col-lg-2">
+						<span class="badge m-2" style="width: 40px;background-color: #0AAD0A;">20%</span>
+						<div class="Card-imgIcon">
+							<img src="./fresh Cart-imgs/food-imgs-10.jpg" class="container">
+							<div class="Shop-card-icon">
+								<button class="btn  border">
+									<ion-icon name="eye-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<ion-icon name="heart-outline"></ion-icon>
+								</button>
+								<button class="btn  border">
+									<i class="fa-solid fa-arrow-right-arrow-left"></i>
+								</button>
+							</div>
+						</div>
+						<div class="Card-Body1 card-body px-2">
+							<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+							<h4 class="fs-6 pb-0"> Amul Butter - 500 g</h4>
+							<div class=" parsentage d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5(149)</p>
+							</div>
+							<div class="but-ret d-flex align-items-center justify-content-between">
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+								<button class="btn text-light py-1 px-3">+Add</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div>
+			<div>
+				<div class="mt-4 mb-2">
+					<h4>Daily Best Sells</h4>
+				</div>
+			</div>
+			<div class="Best-Sells row gap-2 align-items-center justify-content-center my-4">
+				<div class="Organic py-5 px-4 rounded text-light col-12 col-md-2 col-lg-2">
+					<h2>100% Organic Coffee Beans.</h2>
+					<p>Get the best deal before close</p>
+
+					<button class="btn text-light p-2">
+						Shop Now
+					</button>
+				</div>
+				<div class="Shop-Card-1 Shop-card card col-12 col-md-2 col-lg-2">
+					<div class="main-img">
+						<img src="./fresh Cart-imgs/food-imgs-11.jpg" class="container">
+						<div class="Shop-card-icon-1">
+							<button class="btn  border">
+								<ion-icon name="eye-outline"></ion-icon>
+							</button>
+							<button class="btn border">
+								<ion-icon name="heart-outline"></ion-icon>
+							</button>
+							<button class="btn  border">
+								<i class="fa-solid fa-arrow-right-arrow-left"></i>
+							</button>
+						</div>
+					</div>
+					<div class="Card-Body-1 card-body px-2">
+						<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+						<h4 class="fs-6 pb-0">Roast Ground Coffee</h4>
+						<div class=" parsentage d-flex align-items-center justify-content-between gap-2">
+							<div>
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+							</div>
+							<div class="d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+								<p class="my-2" style="font-size: 12px; color: #555;">4.5</p>
+							</div>
+						</div>
+						<div class="but-ret-1 ">
+							<button class="btn text-light p-2">+ Add to Card</button>
+						</div>
+						<div class="d-flex mt-4 gap-2 align-items-center mx-2">
+							<div class="boxs border rounded">
+								<h5>1043</h5>
+								<p>Days</p>
+							</div>
+							<div class="boxs border rounded">
+								<h5 class=" px-2">11</h5>
+								<p class=" px-0">Hours</p>
+							</div>
+							<div class="boxs border rounded">
+								<h5 class=" px-2">16</h5>
+								<p class=" px-0">Mins</p>
+							</div>
+							<div class="boxs border rounded">
+								<h5 class=" px-2">33</h5>
+								<p class=" px-1">Sec</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="Shop-Card-1 Shop-card card col-12 col-md-2 col-lg-2">
+					<div class="main-img">
+						<img src="./fresh Cart-imgs/food-imgs-12.jpg" class="container">
+						<div class="Shop-card-icon-1">
+							<button class="btn  border">
+								<ion-icon name="eye-outline"></ion-icon>
+							</button>
+							<button class="btn  border">
+								<ion-icon name="heart-outline"></ion-icon>
+							</button>
+							<button class="btn  border">
+								<i class="fa-solid fa-arrow-right-arrow-left"></i>
+							</button>
+						</div>
+					</div>
+					<div class="Card-Body-1 card-body px-2">
+						<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+						<h4 class="fs-6 pb-0">Crushed Tomatoes</h4>
+						<div class=" parsentage d-flex align-items-center justify-content-between gap-2">
+							<div>
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+							</div>
+							<div class="d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+									<p class="my-2" style="font-size: 12px; color: #555;">4.5</p>
+							</div>
+						</div>
+						<div class="but-ret-1 ">
+							<button class="btn text-light p-2">+ Add to Card</button>
+						</div>
+						<div class="d-flex mt-4 gap-2 align-items-center mx-2">
+							<div class="boxs border rounded">
+								<h5>1043</h5>
+								<p>Days</p>
+							</div>
+							<div class="boxs border rounded">
+								<h5 class=" px-2">11</h5>
+								<p class=" px-0">Hours</p>
+							</div>
+							<div class="boxs border rounded">
+								<h5 class=" px-2">16</h5>
+								<p class=" px-0">Mins</p>
+							</div>
+							<div class="boxs border rounded">
+								<h5 class=" px-2">33</h5>
+								<p class=" px-1">Sec</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="Shop-Card-1 Shop-card card col-12 col-md-2 col-lg-2">
+					<div class="main-img">
+						<img src="./fresh Cart-imgs/food-imgs-13.jpg" class="container">
+						<div class="Shop-card-icon-1">
+							<button class="btn  border">
+								<ion-icon name="eye-outline"></ion-icon>
+							</button>
+							<button class="btn  border">
+								<ion-icon name="heart-outline"></ion-icon>
+							</button>
+							<button class="btn  border">
+								<i class="fa-solid fa-arrow-right-arrow-left"></i>
+							</button>
+						</div>
+					</div>
+					<div class="Card-Body-1 card-body px-2">
+						<p style="color: #555;" class="para1-2">Snaks & Munchies</p>
+						<h4 class="fs-6 pb-0">Golden Pineapple</h4>
+						<div class=" parsentage d-flex align-items-center justify-content-between gap-2">
+							<div>
+								<h6>$18 <span ><del style="color: #555;">$24</del></span></h6>
+							</div>
+							<div class="d-flex align-items-center gap-2">
+								<img src="./fresh Cart-imgs/star-img.png" class="">
+									<p class="my-2" style="font-size: 12px; color: #555;">4.5</p>
+							</div>
+						</div>
+						<div class="but-ret-1 ">
+							<button class="btn text-light p-2">+ Add to Card</button>
+						</div>
+						<div class="d-flex mt-4 gap-2 align-items-center mx-2">
+							<div class="boxs border rounded">
+								<h5>1043</h5>
+								<p>Days</p>
+							</div>
+							<div class="boxs border rounded">
+								<h5 class=" px-2">11</h5>
+								<p class=" px-0">Hours</p>
+							</div>
+							<div class="boxs border rounded">
+								<h5 class=" px-2">16</h5>
+								<p class=" px-0">Mins</p>
+							</div>
+							<div class="boxs border rounded">
+								<h5 class=" px-2">33</h5>
+								<p class=" px-1">Sec</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="row gap-4 justify-content-center mt-5">
+			<div class="Card-Row card col-3" style="width: 300px; height: 180px;">
+				<div>
+					<img src="./fresh Cart-imgs/clock-img.png" class="mb-5 ps-3">
+					<div class="Card-body2 card-body">
+						<h3 class="card-title">10 minute grocery now</h3>
+						<p>Get your order delivered to your doorstep at the earliest from FreshCart pickup stores near you.</p>
+					</div>
+				</div>
+			</div>
+			<div class="Card-Row card col-3" style="width: 300px; height: 180px;">
+				<div>
+					<img src="./fresh Cart-imgs/gift-img.png" class="mb-5 ps-3">
+					<div class="Card-body2 card-body">
+						<h3 class="card-title">10 minute grocery now</h3>
+						<p>Get your order delivered to your doorstep at the earliest from FreshCart pickup stores near you.</p>
+					</div>
+				</div>
+			</div>
+			<div class="Card-Row card col-3 " style="width: 300px; height: 180px;">
+				<div>
+					<img src="./fresh Cart-imgs/box-img.png" class="mb-5 ps-3">
+					<div class="Card-body2 card-body">
+						<h3 class="card-title">10 minute grocery now</h3>
+						<p>Get your order delivered to your doorstep at the earliest from FreshCart pickup stores near you.</p>
+					</div>
+				</div>
+			</div>
+			<div class="Card-Row card col-3" style="width: 300px; height: 180px;">
+				<div>
+					<img src="./fresh Cart-imgs/reuse-img.png" class="mb-5 ps-3">
+					<div class="Card-body2 card-body">
+						<h3 class="card-title">10 minute grocery now</h3>
+						<p>Get your order delivered to your doorstep at the earliest from FreshCart pickup stores near you.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</main>
+	<footer>
+		<div class="container mb-2">
+			<div class="row justify-content-center foot-list-gropu px-4 mt-5 pt-5">
+				<div class="col-12 col-md-5 col-lg-4 foot-list">
+					<h4>Categories</h4>
+					<div class="d-flex  mt-3">
+						<ul>
+							<li>Vegetables & Fruits</li>
+							<li>Breakfast & instant food</li>
+							<li>Bakery & Biscuits</li>
+							<li>Atta, rice & dal</li>
+							<li>Sauces & spreads</li>
+							<li>Organic & gourmet</li>
+							<li>Baby care</li>
+							<li>Cleaning essentials</li>
+							<li>Personal care</li>
+						</ul>
+						<ul>
+							<li>Dairy, bread & eggs</li>
+							<li>Cold drinks & juices</li>
+							<li>Tea, coffee & drinks</li>
+							<li>Masala, oil & more</li>
+							<li>Chicken, meat & fish</li>
+							<li>Paan corner</li>
+							<li>Pharma & wellness</li>
+							<li>Home & office</li>
+							<li>Pet care</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-12 col-md-3 col-lg-2 foot-list">
+					<h4>Get to know us</h4>
+					<div>
+						<ul>
+							<li>Company</li>
+							<li>About</li>
+							<li>Blog</li>
+							<li>Help Center</li>
+							<li>Our Value</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-12 col-md-3 col-lg-2  foot-list">
+					<h4>For Consumers</h4>
+					<div>
+						<ul>
+							<li>Payments</li>
+							<li>Shipping</li>
+							<li>Product Returns</li>
+							<li>FAQ</li>
+							<li>Shop Checkout</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-12 col-md-3 col-lg-2  foot-list">
+					<h4>Become a Shopper</h4>
+					<div>
+						<ul>
+							<li>Shopper Opportunities</li>
+							<li>Become a Shopper</li>
+							<li>Earnings</li>
+							<li>Ideas & Guides</li>
+							<li>New Retailers</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-12 col-md-3 col-lg-2  foot-list">
+					<h4>Freshcart programs</h4>
+					<div>
+						<ul>
+							<li>Freshcart programs</li>
+							<li>Gift Cards</li>
+							<li>Promos & Coupons</li>
+							<li>Freshcart Ads</li>
+							<li>Careers</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="foot-last mt-5 mb-3 d-flex align-items-center justify-content-between py-4 ">
+				<div class="d-flex align-items-center  foot-last-item">
+					<h4>Payment Partners</h4>
+				</div>
+				<div class="d-flex align-items-center gap-3 foot-last-item-1">
+					<h4 class="pt-2">Get deliveries with FreshCart</h4>
+					<div class="stors-play">
+						<img src="./fresh Cart-imgs/googleplay.png" class="img-1">
+						<img src="./fresh Cart-imgs/appstore.png" class="img-2">
+					</div>
+				</div>
+			</div>
+			<div class="top-arrow">
+				<button class="btn bg-success text-light rounded-pill px-2"><a href="#top"><i class="fa-solid fa-arrow-up"></i></a></button>
+			</div>
+		</div>
+	</footer>
+
+
+
+
+
+
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+	<script>
+	  const myModalEl = document.getElementById('myModal')
+	  const myInput = document.getElementById('myInput')
+
+	  myModalEl.addEventListener('shown.bs.modal', () => {
+	    myInput.focus()
+	  })
+	</script>
+
+    
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+
+
+</body>
+</html>

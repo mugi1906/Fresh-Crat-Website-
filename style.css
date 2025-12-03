@@ -1,0 +1,580 @@
+*{
+	padding: 0px;
+	margin: 0px;
+	box-sizing: border-box;
+	font-family: "Inter", sans-serif;
+
+}
+.log-img img{
+	width: 165px;
+	height: 30px;
+}
+.inp-but button{
+	border: none;
+	outline: none;
+	background: none;
+	position: relative;
+	right: 25px;
+}
+.forms i{
+	display: block;
+}
+.forms input{
+		display: block;
+}
+.loc-but{
+	display: block;
+}
+.para1-4{
+	display: block;
+}
+.inp-but input{
+	width: 520px;
+}
+.icon-1{
+	display: block;
+}
+.Carousels-Inner,
+.Carousels-Item {
+    height: 560px !important;   /* FIXED */
+}
+
+.Carousel-Item img {
+  width: 100%;
+  height: 560px !important;   /* FIXED */
+  object-fit: cover;
+  object-position: center;
+}
+
+.Carousel-Body{
+	padding: 130px 50px;
+}
+.Carousel-Body h1{
+	font-size: 50px; 
+	font-weight: 700;
+}
+.car-body-1 span{
+	font-size: 50px; 
+	font-weight: 700; 
+	color: green;
+}
+.bunt-arow button{
+	text-align: center;
+}
+.CardPages{
+	display: flex;
+	overflow-x: auto;
+}
+.CardPages::-webkit-scrollbar{
+	display: none;
+}
+.group-CardPages{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 1em;
+}
+.CardPage{
+	text-align: center;
+	align-content: center;
+	width: 195px;
+	height: 200px;
+}
+.CardPage img{
+	width: 150px;
+}
+.para-1{
+	width: 50%; 
+	font-size: 12px; 
+	font-weight: 700;
+}
+.Modal-but button{
+	background-color: #21313C;
+	color: white;
+}
+.Modal-but button:hover{
+  background-color: #0AAD0A;
+  color: white;
+}
+.img-prd-1{
+	background-image: url("https://themewagon.github.io/freshcart/assets/images/banner/grocery-banner.png");
+	padding: 35px 50px;
+	background-size: cover;
+}
+.img-prd-2{
+	background-image: url("https://themewagon.github.io/freshcart/assets/images/banner/grocery-banner-2.jpg");
+	padding: 35px 50px;
+	background-size: cover;
+}
+.img-shop button{
+	background-color: #21313C;
+}
+.Shop-card{
+	width: 250px;
+	height: 352px;
+}
+.Shop-card img{
+	width: 200px;
+}
+.parsentage img{
+	width: 85px;
+	height: 20px;
+}
+.but-ret{
+	width: 210px;
+}
+.but-ret button{
+	background-color: #0AAD0A;
+	font-size: 13px;
+	font-weight: 700;
+}
+.Card-Body1{
+	position: absolute;
+	top: 190px;
+}
+.Card-Body-1{
+	position: absolute;
+	top: 250px;
+}
+.Card-body2{
+	position: absolute;
+	top: 50px;
+}
+.para1-2{
+	font-size: 13px;
+	font-weight: 500;
+}
+.Shop-card-icon button{
+	font-size: 13px;
+}
+.Shop-card-icon{
+	position: relative;
+	bottom: 50px;
+	left: 35px;
+}
+.but-ret h6{
+	font-size: 14px;
+}
+.Organic{
+	background-image: url("https://themewagon.github.io/freshcart/assets/images/banner/banner-deal.jpg");
+	width: 335px;
+	height: 500px;
+	background-size: cover;
+}
+.Organic button{
+	background-color: #0AAD0A;
+	font-weight: 700;
+}
+.Organic h2{
+	font-size: 25px;
+}
+.Shop-Card-1{
+	width: 320px;
+	height: 500px;
+}
+.main-img img{
+	width: 300px;
+	height: 250px;
+}
+.Shop-card-icon-1{
+	position: relative;
+	bottom: 50px;
+	left: 80px;
+}
+.but-ret-1 button{
+	background-color: #0AAD0A;
+	width: 100%;
+	font-size: 15px;
+	font-weight: 700;
+}
+.boxs{
+	width: 60px;
+	height: 60px;
+	padding: 8px 12px;
+}
+.boxs h5{
+	font-size: 14px;
+}
+.boxs p{
+	font-size: 12px;
+}
+.Card-Row img{
+	width: 60px;
+	padding-top: 10px;
+}
+.Card-Row h3{
+	font-size: 20px;
+}
+.Card-Row p{
+	font-size: 13px;
+}
+.foot-list{
+	padding: 0px;
+}
+.foot-list h4{
+	font-size: 15px;
+}
+.foot-list ul li{
+	font-size: 15px;
+	list-style-type: none;
+	position: relative;
+	right: 25px;
+}
+.foot-last{
+	border: 1px solid;
+	border-color: #ccc #F0F3F2 #ccc #F0F3F2;
+}
+.foot-last-item h4{
+	font-size: 16px;
+}
+.foot-last-item-1 h4{
+	font-size: 15px;
+}
+.img-1{
+	width: 110px;
+}
+.img-2{
+	width: 100px;
+}
+.Shop-card-icon{
+	display: none;
+}
+.Shop-card:hover{
+	border: 2px solid #0AAD0A;
+	box-shadow: 0px 2px 8px black;
+  transform: translateY(-2px);
+  z-index: 10;
+}
+.Shop-card:hover .Shop-card-icon{
+  display: block;
+}
+.Shop-card-icon-1{
+	display: none;
+}
+.Shop-card:hover .Shop-card-icon-1{
+  display: block;
+}
+.Shop-card-icon button{
+	background-color: white;
+}
+.Shop-card-icon button:hover{
+  background-color: #0AAD0A;
+  color: white;
+}
+.Shop-card-icon-1 button{
+	background-color: white;
+}
+.Shop-card-icon-1 button:hover{
+  background-color: #0AAD0A;
+  color: white;
+}
+.Best-Sells button:hover{
+  background-color: orange;
+}
+.but-ret button:hover{
+  background-color: orange;
+}
+.shop-Prod button:hover{
+  background-color: green;
+}
+.Card-Row{
+	transition-duration: 1s;
+	transition: 0.3s;
+}
+.Card-Row:hover{
+  box-shadow: 0px 2px 8px black;
+  transform: translateY(-2px);
+  z-index: 10;
+}
+.CardPage:hover{
+	border: 2px solid #0AAD0A;
+	box-shadow: 0px 2px 10px black;
+  transform: translateY(-2px);
+  z-index: 10;
+}
+.foot-list h4{
+	color: black;
+	font-weight: 700;
+}
+footer{
+	background-color: #F0F3F2;
+}
+.foot-list ul li:hover{
+	color: #0AAD0A;
+}
+.Nav-2 ul li{
+	position: relative;
+}
+.Nav-2 ul li::after{
+	content: "";
+	position: absolute;
+	width: 0%;
+	height: 3px;
+	left: 0;
+	bottom: -3px;
+	background-color: #0AAD0A;
+	transition: 0.3s;
+}
+.Nav-2 ul li:hover::after{
+	transition: 0.3s;
+	width: 100%;
+	border-radius: 90px;
+}
+.top-arrow{
+  border: 1px solidnone;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.top-arrow button{
+  border: 1px solid;
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+.top-arrow a{
+  text-decoration: none;
+  color: white;
+}
+.top-arrow button:hover{
+  background-color:  #6BB252;
+  transform: scale(1.1);
+  z-index: 10;
+}
+.custom-indicators button {
+  border: 2px solid green;
+  margin: 0 5px;
+  transition: background-color 0.3s ease;
+}
+
+.custom-indicators button.active {
+  background-color: green;
+}
+
+
+
+
+@media(max-width: 1192px){
+	.inp-but input{
+		width: 420px;
+	}
+}
+@media(max-width: 976px){
+	.nav-list{
+		display: flex;
+		flex-direction: column;
+	}
+	.nav-list-1{
+		flex-direction: column;
+	}
+	.Nav-2{
+		display: flex;
+		justify-content: start;
+	}
+	.inp-but{
+		justify-content: start;
+		align-items: end;
+		gap: 0px;
+	}
+	.inp-but input{
+		width: 330px;
+		height: 30px;
+	}
+	.inp-but button{
+		position: relative;
+		right: 25px;
+	}
+	.loc-but{
+		width: 150px;
+	}
+	.img-shop{
+		flex-wrap: wrap;
+	}
+	.Best-Sells{
+		flex-wrap: wrap;
+	}
+	.foot-last{
+		flex-direction: column;
+	}
+}
+@media(max-width: 833px){
+	.inp-but{
+		flex-direction: column;
+		align-items: center;
+		justify-content: end;
+		padding: 20px 0px;
+	}
+	.log-img{
+		position: relative;
+		top: 20px;
+	}
+}
+@media(max-width: 768px){
+
+  .car-body{
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: end;
+    }
+
+  .Carousel-Body h1{
+    font-size: 28px !important;
+    line-height: 35px;
+  }
+
+  .car-body-1 span{
+    font-size: 28px !important;
+  }
+
+  .Carousels-Inner,
+ 	.Carousels-Item{
+    height: 560px !important;
+  }
+
+ 	.Carousel-Item img{
+    height: 560px !important;
+    object-fit: cover !important;
+  }
+  .forms i{
+	display: none;
+	}
+	.forms input{
+			display: none;
+	}
+	.loc-but{
+		display: none;
+	}
+}
+
+@media(max-width: 557px){
+	.car-body h1{
+		font-size: 25px;
+	}
+	.car-body-1 span{
+		font-size: 25px;
+	}
+}
+@media(max-width: 468px){
+	.foot-last-item{
+		flex-direction: column;
+	}
+	.foot-last-item-1{
+		flex-direction: column;
+	}
+	.icon-1{
+		display: none;
+	}
+	.para1-4{
+		display: none;
+	}
+}
+@media(max-width: 450px){
+  .Carousel-Body h1{
+      font-size: 22px !important;
+  }
+
+  .car-body-1 span{
+      font-size: 22px !important;
+  }
+}
+
+@media(max-width: 432px){
+
+	.Shop-card{
+		width: 300px;
+		height: 352px;
+	}
+	.but-ret{
+		width: 250px;
+	}
+	.Card-imgIcon{
+		text-align: center;
+	}
+	.Shop-card-icon{
+		position: relative;
+		bottom: 50px;
+		left: 3px;
+	}
+	.Shop-Card-1{
+		width: 320px;
+		height: 510px;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
